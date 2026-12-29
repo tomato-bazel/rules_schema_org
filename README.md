@@ -35,7 +35,7 @@ rdf.resource  →  rdf_dataset(deps=…)  →  rdf_reason(rdfs, include_base)  �
 ## Requirements
 
 Apache Jena needs a **Java 17+** runtime; `.bazelrc` pins
-`--java_runtime_version=remotejdk_17`.
+`--java_runtime_version=remotejdk_25`.
 
 ## Replaces
 
