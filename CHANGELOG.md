@@ -4,6 +4,22 @@ All notable changes to rules_schema_org. The format is loosely
 [Keep a Changelog](https://keepachangelog.com/) — version headers
 mirror the published bazel-registry entries.
 
+## Unreleased
+
+- The vocabulary is pinned to schema.org 30.0 again. `version/latest` had moved
+  on, so the checksum no longer matched and the build failed.
+
+## 0.0.3 — build against the declared versions
+
+- Removed the development overrides of rules_rdf and rules_jena, and raised
+  both to versions that build: rules_rdf 0.4.0 and rules_jena 0.3.2. 0.0.1 did
+  not build as published.
+
+## 0.0.2 — pin schema.org 30.0
+
+- The vocabulary comes from the fixed `version/30.0` address instead of
+  `version/latest`. The next version, 0.0.3, lost this change by accident.
+
 ## 0.0.1 — schema.org grounding ontology
 
 - Pins the schema.org current vocabulary by sha256 via rules_rdf's
