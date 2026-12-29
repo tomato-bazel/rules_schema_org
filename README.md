@@ -1,3 +1,4 @@
+<!-- Generated from //docs:README.md.tmpl. Edit that file, then: bazel run //docs:module_readme.write -->
 # rules_schema_org
 
 The **grounding ontology** for typed tool-capability matching. Pins
@@ -13,6 +14,21 @@ rules_rdf   — rdf.resource (pin) · rdf_dataset (closure) ·
               rdf_namespace_aspect (harvest/validate) · rdf_reason ·
               sparql_query (producer)
 rules_jena  — Apache Jena backends for the four rdf toolchain types
+```
+
+## Install
+
+Add the registry to `.bazelrc`. Bazel asks registries in order, so keep it first:
+
+```
+common --registry=https://registry.tbzl.dev/
+common --registry=https://bcr.bazel.build/
+```
+
+Then in `MODULE.bazel`:
+
+```starlark
+bazel_dep(name = "rules_schema_org", version = "0.0.3")
 ```
 
 ## Pipeline
