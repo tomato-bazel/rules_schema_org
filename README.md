@@ -28,7 +28,7 @@ common --registry=https://bcr.bazel.build/
 Then in `MODULE.bazel`:
 
 ```starlark
-bazel_dep(name = "rules_schema_org", version = "0.0.3")
+bazel_dep(name = "rules_schema_org", version = "0.0.4")
 ```
 
 ## Pipeline

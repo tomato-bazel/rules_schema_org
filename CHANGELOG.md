@@ -4,10 +4,11 @@ All notable changes to rules_schema_org. The format is loosely
 [Keep a Changelog](https://keepachangelog.com/) — version headers
 mirror the published bazel-registry entries.
 
-## Unreleased
+## 0.0.4 — builds on a new machine again
 
 - The vocabulary is pinned to schema.org 30.0 again. `version/latest` had moved
-  on, so the checksum no longer matched and the build failed.
+  on, so the checksum no longer matched. 0.0.3 only builds where the old file is
+  still in a cache.
 
 ## 0.0.3 — build against the declared versions
 

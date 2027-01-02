@@ -9,7 +9,7 @@
 # a downstream application's schemaorg tooling.
 module(
     name = "rules_schema_org",
-    version = "0.0.3",
+    version = "0.0.4",
 )
 
 bazel_dep(name = "platforms", version = "1.0.0")
